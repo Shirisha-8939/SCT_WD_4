@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #23243a;
+}
+.container {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 28px;
+    background: #303243;
+    border-radius: 11px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+}
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+input[type="text"], input[type="datetime-local"] {
+    flex: 1;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 4px;
+    border: none;
+}
+button[type="submit"] {
+    padding: 9px 16px;
+    background: #18b98b;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+ul#taskList {
+    padding: 0;
+    list-style: none;
+}
+li.taskItem {
+    background: #424566;
+    color: #fff;
+    margin-bottom: 10px;
+    padding: 12px 10px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+li.taskItem.completed {
+    text-decoration: line-through;
+    color: #9adbc1;
+    background: #222436;
+}
+.actions button {
+    margin-left: 6px;
+    background: #798feb;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    padding: 3px 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+.actions button.delete-btn {
+    background: #ed7966;
+}
+input.edit-input, input.edit-datetime {
+    font-size: 14px;
+    padding: 1px 7px;
+    margin-right: 6px;
+    border-radius: 2px;
+    border: 1px solid #bbb;
+    width: 110px;
+}
